@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (440편)
+## 글 목록 (441편)
 
+- [벤딕트 타이어 공기압 나노, 0.1 PSI 단위로 맞추면 알아서 정지](https://m.blog.naver.com/zova2/224496142746) · 2026-11-28
 - [더클래스 안티포그 정체는 120ml 스프레이, 성에 제거는 표기에 없다](https://m.blog.naver.com/zova2/224494955668) · 2026-11-27
 - [벤오토 와이퍼 4점 이상 94%, 6개 중 2개에 물자국 남은 리뷰](https://m.blog.naver.com/zova2/224494960531) · 2026-11-27
 - [BYD 아토3 플러스 충돌 별 4개만 보고 안심하지 마세요](https://m.blog.naver.com/zova2/224494984614) · 2026-11-27
