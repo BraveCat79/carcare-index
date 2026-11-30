@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (444편)
+## 글 목록 (445편)
 
+- [BMW X7 가격에 '이것' 더하면 시작가가 1억 6,454만 원](https://m.blog.naver.com/zova2/224497186940) · 2026-11-29
 - [벤딕트 타이어 공기압 나노, 0.1 PSI 단위로 맞추면 알아서 정지](https://m.blog.naver.com/zova2/224496142746) · 2026-11-28
 - [캐딜락 비스틱 가격은 하나뿐.. 플래티넘에 슈퍼크루즈까지 기본](https://m.blog.naver.com/zova2/224496149336) · 2026-11-28
 - [폴스타4 경쟁 모델 비교, 카메라 11개로 센서부터 다른 차](https://m.blog.naver.com/zova2/224496166780) · 2026-11-28
