@@ -5,8 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (449편)
+## 글 목록 (451편)
 
+- [뷰익 일렉트라 E7 5,400만 원 후반대 말 나오더니 5,299만 원](https://m.blog.naver.com/zova2/224498646118) · 2026-11-30
+- [3톤미만 지게차 면허는 시험 대신 '이것' 12시간](https://m.blog.naver.com/zova2/224498659124) · 2026-11-30
 - [BMW X7 가격에 '이것' 더하면 시작가가 1억 6,454만 원](https://m.blog.naver.com/zova2/224497186940) · 2026-11-29
 - ["폐차 안 해도 나온다고?" 전기차 전환지원금 조건 3년 보유](https://m.blog.naver.com/zova2/224497195772) · 2026-11-29
 - [코나 일렉트릭 보조금 서울 668만 원인데 울릉군은 왜 1,485만 원?](https://m.blog.naver.com/zova2/224497221041) · 2026-11-29
