@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (454편)
+## 글 목록 (455편)
 
+- [투싼 IIHS 목 부상 시험 '미흡', 18종 중 우수는 4종뿐](https://m.blog.naver.com/zova2/224500127554) · 2026-12-01
 - [뷰익 일렉트라 E7 5,400만 원 후반대 말 나오더니 5,299만 원](https://m.blog.naver.com/zova2/224498646118) · 2026-11-30
 - [3톤미만 지게차 면허는 시험 대신 '이것' 12시간](https://m.blog.naver.com/zova2/224498659124) · 2026-11-30
 - [볼보 EX30 서울 3,670만 원.. 크로스컨트리는 보조금이 줄어든다](https://m.blog.naver.com/zova2/224498694199) · 2026-11-30
