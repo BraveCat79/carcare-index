@@ -5,9 +5,13 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (455편)
+## 글 목록 (459편)
 
 - [투싼 IIHS 목 부상 시험 '미흡', 18종 중 우수는 4종뿐](https://m.blog.naver.com/zova2/224500127554) · 2026-12-01
+- [gv90 계약대수 궁금한데.. 4인승이 7인승보다 1억 비싸다](https://m.blog.naver.com/zova2/224500133929) · 2026-12-01
+- [BYD 내비 GPS 리콜 받고도 내 차 위치가 안 잡힌다면?](https://m.blog.naver.com/zova2/224500159386) · 2026-12-01
+- [토요타 시에나 휠체어 가격 9685만원.. 개조 부위도 3년 보증](https://m.blog.naver.com/zova2/224500397717) · 2026-12-01
+- [2027 테슬라 모델 3 포토 속 '이것' 국내 차엔 아직 미확정](https://m.blog.naver.com/zova2/224500450557) · 2026-12-01
 - [뷰익 일렉트라 E7 5,400만 원 후반대 말 나오더니 5,299만 원](https://m.blog.naver.com/zova2/224498646118) · 2026-11-30
 - [3톤미만 지게차 면허는 시험 대신 '이것' 12시간](https://m.blog.naver.com/zova2/224498659124) · 2026-11-30
 - [볼보 EX30 서울 3,670만 원.. 크로스컨트리는 보조금이 줄어든다](https://m.blog.naver.com/zova2/224498694199) · 2026-11-30
