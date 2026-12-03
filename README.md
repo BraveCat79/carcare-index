@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (459편)
+## 글 목록 (460편)
 
+- [벤딕트 점프스타터 링키지는 애니부스트보다 2000mAh 크다](https://m.blog.naver.com/zova2/224501616583) · 2026-12-02
 - [투싼 IIHS 목 부상 시험 '미흡', 18종 중 우수는 4종뿐](https://m.blog.naver.com/zova2/224500127554) · 2026-12-01
 - [gv90 계약대수 궁금한데.. 4인승이 7인승보다 1억 비싸다](https://m.blog.naver.com/zova2/224500133929) · 2026-12-01
 - [BYD 내비 GPS 리콜 받고도 내 차 위치가 안 잡힌다면?](https://m.blog.naver.com/zova2/224500159386) · 2026-12-01
