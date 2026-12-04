@@ -5,9 +5,13 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (465편)
+## 글 목록 (469편)
 
 - ["신형 기다렸는데 단종?" 렉서스 RX450h 뒤를 이은 세 이름](https://m.blog.naver.com/zova2/224503036478) · 2026-12-03
+- [테슬라 DC콤보 보관함, 호환 목록엔 주니퍼·하이랜드만 있다](https://m.blog.naver.com/zova2/224503041652) · 2026-12-03
+- [0W30 엔진오일 디젤에 넣어도 될까, 라벨의 C2·C3 두 글자](https://m.blog.naver.com/zova2/224503066826) · 2026-12-03
+- [기아 K9 가격표 3.3 터보는 654만 원 비싼데 자동차세는 덜 낸다](https://m.blog.naver.com/zova2/224503078823) · 2026-12-03
+- [도요타 하이랜더 ev 가격 '확정'이라는 글 믿지 마세요](https://m.blog.naver.com/zova2/224503090750) · 2026-12-03
 - [벤딕트 점프스타터 링키지는 애니부스트보다 2000mAh 크다](https://m.blog.naver.com/zova2/224501616583) · 2026-12-02
 - [렉서스 ES350h 가격 7,290만 원, ES300h보다 565만 원 올라](https://m.blog.naver.com/zova2/224501656618) · 2026-12-02
 - ["수입차라도 정비 걱정은 덜겠네" 뷰익 코리아 E7 센터 115곳](https://m.blog.naver.com/zova2/224501674798) · 2026-12-02
