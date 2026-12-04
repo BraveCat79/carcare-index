@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (464편)
+## 글 목록 (465편)
 
+- ["신형 기다렸는데 단종?" 렉서스 RX450h 뒤를 이은 세 이름](https://m.blog.naver.com/zova2/224503036478) · 2026-12-03
 - [벤딕트 점프스타터 링키지는 애니부스트보다 2000mAh 크다](https://m.blog.naver.com/zova2/224501616583) · 2026-12-02
 - [렉서스 ES350h 가격 7,290만 원, ES300h보다 565만 원 올라](https://m.blog.naver.com/zova2/224501656618) · 2026-12-02
 - ["수입차라도 정비 걱정은 덜겠네" 뷰익 코리아 E7 센터 115곳](https://m.blog.naver.com/zova2/224501674798) · 2026-12-02
