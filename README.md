@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (469편)
+## 글 목록 (470편)
 
+- [평택 자동차 검사소 찾을 때 공단 요금표만 믿지 마세요](https://m.blog.naver.com/zova2/224504322980) · 2026-12-04
 - ["신형 기다렸는데 단종?" 렉서스 RX450h 뒤를 이은 세 이름](https://m.blog.naver.com/zova2/224503036478) · 2026-12-03
 - [테슬라 DC콤보 보관함, 호환 목록엔 주니퍼·하이랜드만 있다](https://m.blog.naver.com/zova2/224503041652) · 2026-12-03
 - [0W30 엔진오일 디젤에 넣어도 될까, 라벨의 C2·C3 두 글자](https://m.blog.naver.com/zova2/224503066826) · 2026-12-03
