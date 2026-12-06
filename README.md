@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (474편)
+## 글 목록 (475편)
 
+- [벤딕트 목쿠션 차종 가릴까? 판매 페이지는 색상만 나눴어요](https://m.blog.naver.com/zova2/224505303243) · 2026-12-05
 - [평택 자동차 검사소 찾을 때 공단 요금표만 믿지 마세요](https://m.blog.naver.com/zova2/224504322980) · 2026-12-04
 - ["온라인으로 끝난 줄" 운전면허 필기시험 접수 전 교통안전교육 1시간](https://m.blog.naver.com/zova2/224504328646) · 2026-12-04
 - [2026 BMW X3 모의견적 취득세 7%로 그냥 곱하지 마세요](https://m.blog.naver.com/zova2/224504350909) · 2026-12-04
