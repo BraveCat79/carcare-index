@@ -5,9 +5,14 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (475편)
+## 글 목록 (480편)
 
+- ["AMG인데 204마력 그대로네" 벤츠 e200 amgline 제원](https://m.blog.naver.com/zova2/224505617998) · 2026-12-06
 - [벤딕트 목쿠션 차종 가릴까? 판매 페이지는 색상만 나눴어요](https://m.blog.naver.com/zova2/224505303243) · 2026-12-05
+- [더클래스 카샴푸 평점 4.85, 약산성 찾으면 빼야 하는 1000ml](https://m.blog.naver.com/zova2/224505306701) · 2026-12-05
+- ["셀토스보다 확연히 길다" 뷰익 엔비스타 휠베이스 2,700mm](https://m.blog.naver.com/zova2/224505310224) · 2026-12-05
+- [기아 12월 프로모션 300만 원, 그중 절반은 9월 재고 몫](https://m.blog.naver.com/zova2/224505314399) · 2026-12-05
+- ["캠핑카라더니 트림이 없네" 기아 PV5 캠핑카 가격 4,250만 원부터](https://m.blog.naver.com/zova2/224505332146) · 2026-12-05
 - [평택 자동차 검사소 찾을 때 공단 요금표만 믿지 마세요](https://m.blog.naver.com/zova2/224504322980) · 2026-12-04
 - ["온라인으로 끝난 줄" 운전면허 필기시험 접수 전 교통안전교육 1시간](https://m.blog.naver.com/zova2/224504328646) · 2026-12-04
 - [2026 BMW X3 모의견적 취득세 7%로 그냥 곱하지 마세요](https://m.blog.naver.com/zova2/224504350909) · 2026-12-04
