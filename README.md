@@ -5,9 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (480편)
+## 글 목록 (481편)
 
 - ["AMG인데 204마력 그대로네" 벤츠 e200 amgline 제원](https://m.blog.naver.com/zova2/224505617998) · 2026-12-06
+- [QHD블랙박스 Q9 GPS는 외장, 파인뷰 X600은 본체 안](https://m.blog.naver.com/zova2/224506441100) · 2026-12-06
 - [벤딕트 목쿠션 차종 가릴까? 판매 페이지는 색상만 나눴어요](https://m.blog.naver.com/zova2/224505303243) · 2026-12-05
 - [더클래스 카샴푸 평점 4.85, 약산성 찾으면 빼야 하는 1000ml](https://m.blog.naver.com/zova2/224505306701) · 2026-12-05
 - ["셀토스보다 확연히 길다" 뷰익 엔비스타 휠베이스 2,700mm](https://m.blog.naver.com/zova2/224505310224) · 2026-12-05
