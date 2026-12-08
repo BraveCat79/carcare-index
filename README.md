@@ -5,9 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (486편)
+## 글 목록 (487편)
 
 - [스타리아 와이퍼 조수석 400mm 자리에 700mm 집으면?](https://m.blog.naver.com/zova2/224506660737) · 2026-12-07
+- [투싼NX4 와이퍼 650mm 제품에 조수석 400mm는 안 들어 있다](https://m.blog.naver.com/zova2/224507577523) · 2026-12-07
 - ["AMG인데 204마력 그대로네" 벤츠 e200 amgline 제원](https://m.blog.naver.com/zova2/224505617998) · 2026-12-06
 - [렉서스 NX450h+ 가격 43만 원 오른 거 아셨어요?](https://m.blog.naver.com/zova2/224506287818) · 2026-12-06
 - [렉서스 RX500h 1억2,110만 원인데 350h와 크기는 똑같다](https://m.blog.naver.com/zova2/224506297705) · 2026-12-06
