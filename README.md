@@ -5,11 +5,16 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (492편)
+## 글 목록 (497편)
 
+- ["7인승보다 비싸다고?" 2027 쏘렌토 X-Line 가격 속 6인승](https://m.blog.naver.com/zova2/224509333508) · 2026-12-09
 - [2027 셀토스 모의견적 X-Line은 시그니처보다 118만 원 비싸다](https://m.blog.naver.com/zova2/224507927025) · 2026-12-08
 - ['350 맞나' QM3 와이퍼 조수석 길이 표기만 세 가지](https://m.blog.naver.com/zova2/224508000289) · 2026-12-08
 - [LF쏘나타 엔진오일 세트 가솔린 2.0에 넣으면 0.3L 모자랄까](https://m.blog.naver.com/zova2/224508904727) · 2026-12-08
+- [G80 와이퍼 조수석을 450mm로 알았다면 50mm 길게 산 셈](https://m.blog.naver.com/zova2/224508914474) · 2026-12-08
+- [“GV80 와이퍼 왜 한 짝만 팔아?” 운전석 650mm 블레이드](https://m.blog.naver.com/zova2/224508918792) · 2026-12-08
+- [쏘렌토 하이브리드 트렁크매트 가솔린 치수로 사면 맞을까](https://m.blog.naver.com/zova2/224508927184) · 2026-12-08
+- [자동차 등록증 출력 무료로 되는 곳, 600원 낸 건 사본이었다](https://m.blog.naver.com/zova2/224508931574) · 2026-12-08
 - [스타리아 와이퍼 조수석 400mm 자리에 700mm 집으면?](https://m.blog.naver.com/zova2/224506660737) · 2026-12-07
 - [투싼NX4 와이퍼 650mm 제품에 조수석 400mm는 안 들어 있다](https://m.blog.naver.com/zova2/224507577523) · 2026-12-07
 - ["색 하나에 407만 원?" 모델Y 퀵실버 처음 붙은 추가금](https://m.blog.naver.com/zova2/224507582664) · 2026-12-07
