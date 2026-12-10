@@ -5,9 +5,11 @@
 - 블로그: https://m.blog.naver.com/zova2
 - 글 목록 페이지: https://bravecat79.github.io/carcare-index/
 
-## 글 목록 (497편)
+## 글 목록 (499편)
 
 - ["7인승보다 비싸다고?" 2027 쏘렌토 X-Line 가격 속 6인승](https://m.blog.naver.com/zova2/224509333508) · 2026-12-09
+- [스파크 와이퍼 조수석 '400mm'가 그대로 맞는 건 초기형뿐](https://m.blog.naver.com/zova2/224510221414) · 2026-12-09
+- ["날짜는 또 없네" 지커 7GT 출시, 이르면 2027년 초라는 말뿐](https://m.blog.naver.com/zova2/224510230190) · 2026-12-09
 - [2027 셀토스 모의견적 X-Line은 시그니처보다 118만 원 비싸다](https://m.blog.naver.com/zova2/224507927025) · 2026-12-08
 - ['350 맞나' QM3 와이퍼 조수석 길이 표기만 세 가지](https://m.blog.naver.com/zova2/224508000289) · 2026-12-08
 - [LF쏘나타 엔진오일 세트 가솔린 2.0에 넣으면 0.3L 모자랄까](https://m.blog.naver.com/zova2/224508904727) · 2026-12-08
